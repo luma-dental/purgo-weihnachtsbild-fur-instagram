@@ -1,0 +1,7 @@
+# Zwischenschritte, werden von quelle/prep.py und quelle/build.js erzeugt
+/quelle/_*.html
+/quelle/*_story.png
+/quelle/*_feed.png
+node_modules/
+__pycache__/
+.env*
