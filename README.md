@@ -1,11 +1,11 @@
 # Purgo Deutschland – Weihnachtsbilder 2026
 
-Vier Motive „Frohe Weihnachten wünscht Purgo Deutschland“, jeweils als Story (1080 × 1920, Instagram und WhatsApp) und als Instagram-Beitrag (1080 × 1350).
+Vier Motive und eine Variante „Frohe Weihnachten wünscht Purgo Deutschland“, jeweils als Story (1080 × 1920, Instagram und WhatsApp) und als Instagram-Beitrag (1080 × 1350).
 
 Die fertigen Bilder liegen in `Purgo_Weihnachten/`:
 
 1. Pink
-2. Weiß mit pinken Akzenten
+2. Weiß mit pinken Akzenten, dazu Variante 2b mit kleinem Zahn mit Schleife
 3. Weihnachtszahn
 4. Netzwerkbaum
 
